@@ -17,11 +17,15 @@
 2. Change view to **Large Icons** or **Extra Large Icons**
 3. See your XBT thumbnails!
 
+---
+
 ## 🔧 **If Thumbnails Don't Appear:**
 
 1. **Right-click** `clear_cache.bat`
 2. Select **"Run as administrator"**
 3. Navigate back to your XBT folder
+
+---
 
 ## 🗑️ **To Uninstall:**
 
