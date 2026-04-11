@@ -23,6 +23,8 @@
 2. Change view to **Large Icons** or **Extra Large Icons**
 3. See your XBT thumbnails!
 
+<img width="1919" height="1199" alt="Screenshot 2026-04-01 123819" src="https://github.com/user-attachments/assets/aa03ccf6-fd8f-4d8b-9241-011bf38ed392" />
+
 ---
 
 ## 🔧 **If Thumbnails Don't Appear:**
